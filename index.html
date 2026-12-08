@@ -88,6 +88,23 @@ td.pos{color:var(--gain)}
 <p class="lede">Move the sliders to see profit before income tax on a cash purchase. Starting values match the deal analysis: $322,000 purchase, $70,000 rehab, $475,000 resale, no agent commissions.</p>
 
 <noscript><p class="jswarn">Turn on JavaScript to use this calculator.</p></noscript>
+<div class="grid">
+<section class="ctrl">
+  <h2>Deal inputs</h2>
+  <div class="presets" id="presets"><button type="button" data-p="0">Light rehab, no agents</button><button type="button" data-p="1">Light rehab, both agents</button><button type="button" data-p="2">Lighter finish, $455K</button><button type="button" data-p="3">Full rehab</button><button type="button" data-p="4">Buy at NW est. contract</button></div>
+  <div id="sliders">
+<div class="row"><div class="rh"><label for="buy">Purchase price</label><output id="buyO">$322,000</output></div>
+<input type="range" id="buy" min="250000" max="400000" step="1000" value="322000" style="--p:48%">
+<div class="ticks"><span style="left:30.2%">Credit bid</span><span style="left:83.33333333333334%">Bank list</span></div>
+</div>
+<div class="row"><div class="rh"><label for="reno">Rehab budget</label><output id="renoO">$70,000</output></div>
+<input type="range" id="reno" min="30000" max="175000" step="5000" value="70000" style="--p:27.586206896551722%">
+<div class="ticks"><span style="left:27.586206896551722%">Light</span><span style="left:65.51724137931035%">Full</span></div>
+</div>
+<div class="row"><div class="rh"><label for="over">Rehab overrun</label><output id="overO">0%</output></div>
+<input type="range" id="over" min="0" max="50" step="5" value="0" style="--p:0%">
+
+<div class="hint">Extra on top of the budget for surprises</div></div>
 <div class="row"><div class="rh"><label for="arv">Resale price</label><output id="arvO">$475,000</output></div>
 <input type="range" id="arv" min="400000" max="540000" step="5000" value="475000" style="--p:53.57142857142857%">
 <div class="ticks"><span style="left:53.57142857142857%">ARV</span><span style="left:78.57142857142857%">Top comp</span></div>
